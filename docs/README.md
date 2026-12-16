@@ -11,9 +11,17 @@
 Your integrated platform in the world of financial technology, where opportunities meet investment.
 
 <!-- RABEH:README:START -->
-**README version:** `1.0.0` · **Last updated:** `2026-11-10`  
-**Last change:** Standardized RABEH branding, navigation and version tracking; retained the existing technical guide and attribution.
+**README version:** `1.0.1` · **Last updated:** `2026-12-16`
+**Last change:** Linked change history, ownership and workflow checks for the documentation index.
 <!-- RABEH:README:END -->
+
+## Find the right guide
+
+This historical prototype handles trajectory data. Keep the examples isolated from RABEH customer workflows.
+
+[Setup and ownership](repository-guide.md) · [Changes](https://github.com/Rabeh-LLC-KSA/TriageServer/commits/master/docs) · [Workflow runs](https://github.com/Rabeh-LLC-KSA/TriageServer/actions)
+
+Use synthetic coordinates and check input format, parsing and output units.
 
 Documentation version is independent of application/package versions. [File history](https://github.com/Rabeh-LLC-KSA/TriageServer/commits/master/docs/README.md).
 
@@ -46,4 +54,5 @@ Index reviewed 2026-11-03. Current guidance, source-level component notes and da
 
 | Version | Date | Changes |
 | --- | --- | --- |
+| 1.0.1 | 2026-12-16 | Linked change history, ownership and workflow checks for the documentation index. |
 | 1.0.0 | 2026-11-10 | Standardized RABEH branding, navigation and version tracking; retained the existing technical guide and attribution. |

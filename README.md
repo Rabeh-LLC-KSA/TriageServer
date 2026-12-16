@@ -11,9 +11,20 @@
 Your integrated platform in the world of financial technology, where opportunities meet investment.
 
 <!-- RABEH:README:START -->
-**README version:** `1.1.0` · **Last updated:** `2026-11-11`  
-**Last change:** Documented environment configuration, setup, /path API, new npm scripts, Node >=20 and CI after runtime/security remediation.
+**README version:** `1.2.0` · **Last updated:** `2026-12-16`
+**Last change:** Added trajectory prototype navigation and verification steps.
 <!-- RABEH:README:END -->
+
+## Trajectory prototype
+
+This historical prototype handles trajectory data. Keep the examples isolated from RABEH customer workflows.
+
+[Setup and ownership](docs/repository-guide.md) · [Documentation index](docs/README.md) · [Configuration](package.json) · [Changes](https://github.com/Rabeh-LLC-KSA/TriageServer/commits/master) · [Workflow runs](https://github.com/Rabeh-LLC-KSA/TriageServer/actions)
+
+**Verification**
+Use synthetic coordinates and check input format, parsing and output units.
+
+Track changes against `master`. Link the pull request, tested commit and workflow run. For a release, record the deployed version and the result of a runtime check.
 
 Documentation version is independent of application/package versions. [File history](https://github.com/Rabeh-LLC-KSA/TriageServer/commits/master/README.md).
 
@@ -148,5 +159,6 @@ Choose the next version and actual date; replace `README.md` with a nested guide
 
 | Version | Date | Changes |
 | --- | --- | --- |
+| 1.2.0 | 2026-12-16 | Added trajectory prototype navigation and verification steps. |
 | 1.1.0 | 2026-11-11 | Documented environment configuration, setup, /path API, new npm scripts, Node >=20 and CI after runtime/security remediation. |
 | 1.0.0 | 2026-11-10 | Reorganized repository guidance; added the RABEH slogan, four-pillar map, documentation version and maintenance checks. |
